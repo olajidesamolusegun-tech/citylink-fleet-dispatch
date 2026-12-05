@@ -1,0 +1,4 @@
+[
+  {"vehicle_id": "CL-101", "driver": "Tunde Adeyemi", "hub":"North", "status":"Available"},
+  {"vehicle_id": "CL-102", "driver": "Chidi Okeke", "hub": "Central","status": "In Transit"}
+]
